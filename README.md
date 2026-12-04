@@ -65,8 +65,7 @@ bin/                 generated: the distributable libraries only (see below)
 ```
 
 The platform layer is a library in `lib/inkerface/src/` with its public
-headers in `include/inkerface/`, as the project standards require; the
-layout follows [native](https://github.com/wischner/native).
+headers in `include/inkerface/`, as the project standards require.
 
 ## Building
 
